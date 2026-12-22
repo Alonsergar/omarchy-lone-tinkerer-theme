@@ -10,7 +10,14 @@ omarchy theme install https://github.com/Alonsergar/omarchy-lone-tinkerer-theme.
 
 ## Wallpapers
 
-This repo ships no images: the artwork belongs to its authors. These are the wallpapers the palette was tuned against. Download the ones you like from their pages into `~/.config/omarchy/backgrounds/lone-tinkerer/`, then pick one with `omarchy theme bg-switcher`.
+Included in this repo, both by John Atkinson Grimshaw (1836–1893) and in the public domain:
+
+| Wallpaper | Source |
+|---|---|
+| Greenock (1882) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Greenock_by_John_Atkinson_Grimshaw,_1882.jpg) |
+| Glasgow Docks | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grimshaw_Glasgow_Docks.jpg) |
+
+The palette was tuned against the ones below. They are not included, because the artwork belongs to its authors. Download the ones you like from their pages into `~/.config/omarchy/backgrounds/lone-tinkerer/`, then pick one with `omarchy theme bg-switcher`.
 
 | Wallpaper | Author / source |
 |---|---|
@@ -23,4 +30,4 @@ This repo ships no images: the artwork belongs to its authors. These are the wal
 
 ## License
 
-[MIT](LICENSE) for the files in this repo. It does not cover the linked wallpapers, which belong to their authors.
+[MIT](LICENSE) for the files in this repo. It does not cover the linked wallpapers, which belong to their authors, or the two included paintings, which are in the public domain.
