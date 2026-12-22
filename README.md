@@ -17,8 +17,6 @@ Included in this repo, both by John Atkinson Grimshaw (1836–1893) and in the p
 | Greenock (1882) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Greenock_by_John_Atkinson_Grimshaw,_1882.jpg) |
 | Glasgow Docks | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grimshaw_Glasgow_Docks.jpg) |
 
-The palette was tuned against the ones below. They are not included, because the artwork belongs to its authors. Download the ones you like from their pages into `~/.config/omarchy/backgrounds/lone-tinkerer/`, then pick one with `omarchy theme bg-switcher`.
-
 | Wallpaper | Author / source |
 |---|---|
 | [Coffee before the train](https://wallhaven.cc/w/nzeowj) | Unknown. If you know who painted it, please open an issue |
