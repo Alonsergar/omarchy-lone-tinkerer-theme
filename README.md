@@ -20,3 +20,7 @@ This repo ships no images: the artwork belongs to its authors. These are the wal
 | [Rainy city](https://wallhaven.cc/w/wyxjz6) | [ArtStation](https://www.artstation.com/artwork/6VYN0) |
 | [Ember city](https://wallhaven.cc/w/zm8zxo) | [ArtStation](https://www.artstation.com/artwork/ldk5V) |
 | [Little robot](https://wallhaven.cc/w/x6qoxz) | [Machinarium, Amanita Design](https://amanita-design.net/games/machinarium.html) |
+
+## License
+
+[MIT](LICENSE) for the files in this repo. It does not cover the linked wallpapers, which belong to their authors.
